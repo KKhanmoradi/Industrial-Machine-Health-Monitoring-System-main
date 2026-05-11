@@ -86,12 +86,6 @@ The system successfully streams telemetry data to the cloud. Below are the visua
 ## 🔮 Future Scope (AI/ML)
 *   **On-Device FFT:** Implementing Fast Fourier Transform using the ARM CMSIS-DSP library to convert time-domain vibration data into frequency-domain for spectral fault signature analysis.
 *   **Predictive Models:** Training a Linear Regression model on collected data to predict "Time to Failure" (RUL - Remaining Useful Life).
-
----
-
-### 👥 Project Contributors
-
-**Shivaprasad V Toggi** (Team Lead)  
 **Varun Gowda J**  
 **Sneha K M**  
 **Sinchana**  
